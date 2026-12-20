@@ -1,0 +1,14 @@
+# Claves y configuracion local (NUNCA subir)
+*.env
+agente.env
+conector.env
+
+# Registros y respaldos
+*.log
+*.parcial
+claude_desktop_config.respaldo-*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
